@@ -12,7 +12,12 @@
           "package_name": "com.example.flutter_application_1"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "713383141072-69hu1ag3c9s0hc908lcufl8no04m3h3p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyDoNhZjZ-FhwpIeCiY0GW-dQAE82AZNuvU"
@@ -20,7 +25,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713383141072-69hu1ag3c9s0hc908lcufl8no04m3h3p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "713383141072-u0d314i7jdr19a0gq3su1td38mpfgri1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterApplication1"
+              }
+            }
+          ]
         }
       }
     }

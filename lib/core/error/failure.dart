@@ -20,6 +20,10 @@ class ValidationFailure extends Failure {
   const ValidationFailure(super.message);
 }
 
+class FirestoreFailure extends Failure {
+  const FirestoreFailure(super.message);
+}
+
 class AiFailure extends Failure {
   const AiFailure(super.message);
 }

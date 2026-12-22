@@ -25,10 +25,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.iOS:
         return ios;
       case TargetPlatform.macOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for macos - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return macos;
       case TargetPlatform.windows:
         return windows;
       case TargetPlatform.linux:
@@ -50,13 +47,13 @@ class DefaultFirebaseOptions {
     projectId: 'studybuddy-c382f',
     storageBucket: 'studybuddy-c382f.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyCfMKr9xtED0MtinDMvG5g0O0KR6XgdPC4',
     appId: '1:713383141072:ios:c6a11251f6ed3fb0da88d5',
     messagingSenderId: '713383141072',
     projectId: 'studybuddy-c382f',
     storageBucket: 'studybuddy-c382f.firebasestorage.app',
+    iosClientId: '713383141072-u0d314i7jdr19a0gq3su1td38mpfgri1.apps.googleusercontent.com',
     iosBundleId: 'com.example.flutterApplication1',
   );
 
@@ -69,7 +66,6 @@ class DefaultFirebaseOptions {
     storageBucket: 'studybuddy-c382f.firebasestorage.app',
     measurementId: 'G-Q3TFTFH6MC',
   );
-
   static const FirebaseOptions web = FirebaseOptions(
     apiKey: 'AIzaSyBSHWi7Za08awO5A1QyXDT6rdYVtSL20gI',
     appId: '1:713383141072:web:f79f8a3fe7c7e552da88d5',
@@ -78,5 +74,15 @@ class DefaultFirebaseOptions {
     authDomain: 'studybuddy-c382f.firebaseapp.com',
     storageBucket: 'studybuddy-c382f.firebasestorage.app',
     measurementId: 'G-Q3TFTFH6MC',
+  );
+
+  static const FirebaseOptions macos = FirebaseOptions(
+    apiKey: 'AIzaSyCfMKr9xtED0MtinDMvG5g0O0KR6XgdPC4',
+    appId: '1:713383141072:ios:c6a11251f6ed3fb0da88d5',
+    messagingSenderId: '713383141072',
+    projectId: 'studybuddy-c382f',
+    storageBucket: 'studybuddy-c382f.firebasestorage.app',
+    iosClientId: '713383141072-u0d314i7jdr19a0gq3su1td38mpfgri1.apps.googleusercontent.com',
+    iosBundleId: 'com.example.flutterApplication1',
   );
 }
